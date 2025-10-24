@@ -1,9 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=500&color=007BFF&center=true&vCenter=true&width=600&lines=Привет!+Я+стремлюсь+стать+великим+фронтенд-разработчиком" alt="Typing SVG" />
-  
-  <br>
-  
-  <a href="https://react.dev">
+   <a href="https://react.dev">
     <img src="https://img.shields.io/badge/React-19.2.0-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
   </a>
   <a href="https://vitejs.dev">
@@ -92,10 +88,5 @@
 - 🔗 **Портфолио**: [https://github.com/Fe1exxx?tab=repositories]
 
 ---
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ВАШ_НИК&show_icons=true&theme=radical&count_private=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ВАШ_НИК&layout=compact&theme=radical" width="48%" />
-</div>
 
 <br>
